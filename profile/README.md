@@ -1,6 +1,6 @@
 # Open Engineering Language
 
-![Open Engineering Language](./hero-banner.png)
+![Open Engineering Language](../assets/hero-banner.png)
 
 > Do not reinvent the vocabulary. Compose the story.
 
